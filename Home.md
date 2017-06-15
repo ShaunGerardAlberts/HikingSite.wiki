@@ -11,19 +11,19 @@ The goal of this assignment is more learning focussed than creating an authentic
 ## Website Planning, effective implementation and interactivity
 
 The site doesn’t have to be sensible but should rather allow the developer to showcase the above-mentioned goals have been met.  The site should contain everything needed to meet the goals stated above.  This the site needs to contain:
-• a blog section,
-• a contact section where an email can be sent
-• a slider section 
-• a scroll plugin
-• code to ensure a valid email is entered
-• and a button where the user can read more on the blog
+- a blog section,
+- a contact section where an email can be sent
+- a slider section 
+- a scroll plugin
+- code to ensure a valid email is entered
+- and a button where the user can read more on the blog
 
 ## Interactivity
-•	The slider will display a new image every few seconds and the user can click to the next or previous image as well as pause and restart the slider.
-•	The user can load more blogs by pressing the ‘Load more’ button.
-•	The use can read the full blog content data by pressing the ‘Read more’ button.
-•	The user can send an email by entering a valid email and clicking the ‘Submit’ button.
-•	The navigation bar will be changed to fixed when the user scrolls past a certain point.
+-	The slider will display a new image every few seconds and the user can click to the next or previous image as well as pause and restart the slider.
+-	The user can load more blogs by pressing the ‘Load more’ button.
+-	The use can read the full blog content data by pressing the ‘Read more’ button.
+-	The user can send an email by entering a valid email and clicking the ‘Submit’ button.
+-	The navigation bar will be changed to fixed when the user scrolls past a certain point.
 
 ## Aesthetic Rationale
 When researching sites the common colours that emerged were greens, browns and blues for the images.  These colours represent hiking well, because on a hike you are likely to see a lot of green bushes, leaves and grass along with blue skies, water, mountains and ground.  Then white and black was typically used for the background and text respectively.  Most hiking sites were blog type websites with the aim of educating users about nearby trails and the accessories needed to hike.  That means that these websites tend to have many articles and words to read.  Therefor the clear contrast and east to read offered by black text on a white background made sense.
