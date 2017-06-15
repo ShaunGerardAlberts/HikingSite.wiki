@@ -18,7 +18,7 @@ The site doesn’t have to be sensible but should rather allow the developer to 
 • code to ensure a valid email is entered
 • and a button where the user can read more on the blog
 
-4	Interactivity
+## Interactivity
 •	The slider will display a new image every few seconds and the user can click to the next or previous image as well as pause and restart the slider.
 •	The user can load more blogs by pressing the ‘Load more’ button.
 •	The use can read the full blog content data by pressing the ‘Read more’ button.
