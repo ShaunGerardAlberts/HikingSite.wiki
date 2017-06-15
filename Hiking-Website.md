@@ -1,4 +1,3 @@
-# HikingSite
 ## Goals
 The goal of this assignment is more learning focussed than creating an authentic hiking website.  Personally, I can highlight aspects that I wanted to learn, they are:
 - Bootstrap
